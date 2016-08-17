@@ -94,3 +94,20 @@ https://sourceforge.net/projects/mozart-oz/
     {Browse Y}
     {Browse X*Y}
 
+###class
+
+    declare
+    fun {NewCounter}  C Bump Read in
+       C={NewCell 0}
+       fun {Bump}
+          C:=@C+1
+          @C
+       end
+       fun {Read}
+          @C
+       end
+       counter(bump:Bump read:Read)
+    end
+    
+    declare Ctr1={NewCounter}
+    {Browse {Ctr1.bump}}
