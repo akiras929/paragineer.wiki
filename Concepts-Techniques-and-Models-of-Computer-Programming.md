@@ -6,11 +6,13 @@ https://sourceforge.net/projects/mozart-oz/
 （emacsも自動でインストールされます）
 
 ###Mac
-
+emacsインストール
     # brew install emacs --with-cocoa
     # brew linkapps emacs
     Linking: /usr/local/opt/emacs/Emacs.app
     Linked 1 app to /Applications
+ozシステムのインストール  
+(MorzartをAppicationsにドラッグ＆ドロップ)
 
 ##第一章
 
