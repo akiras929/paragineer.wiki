@@ -1,8 +1,8 @@
 #Mozart-Oz環境のインストール
 
 ##Windows
-https://sourceforge.net/projects/mozart-oz/
-よりexeをダウンロードして実行
+https://sourceforge.net/projects/mozart-oz/  
+よりexeをダウンロードして実行  
 （emacsも自動でインストールされます）
 
 ##Mac
