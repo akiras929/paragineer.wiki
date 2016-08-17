@@ -123,3 +123,37 @@ end
 declare Ctr1={NewCounter}
 {Browse {Ctr1.bump}}
 ````
+
+###非決定性と時間
+```oz
+declare
+C={NewCell 0}
+thread
+   C:=1
+end
+thread
+   C:=2
+end
+{Browse @C}
+```
+
+###Lock
+```oz
+declare
+C={NewCell 0}
+L={NewLock}
+thread
+   lock L then I in
+      I=@C
+      C:=I+1
+   end
+end
+thread
+   lock L then J in
+      J=@C
+      C:=J+1
+   end
+end
+{Delay 1}
+{Browse @C}
+```
