@@ -82,3 +82,15 @@ https://sourceforge.net/projects/mozart-oz/
     
     {Browse {GenericPascal Xor 10}}
     {Browse {GenericPascal Add 10}}
+
+###thread
+
+    declare X in
+       thread {Browse start} {Delay 1000} X=99 end
+    declare Y in
+       thread {Browse start3} Y=1 end
+    
+    {Browse start2}
+    {Browse Y}
+    {Browse X*Y}
+
