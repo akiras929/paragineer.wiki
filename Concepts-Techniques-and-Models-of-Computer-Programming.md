@@ -16,11 +16,11 @@ https://sourceforge.net/projects/mozart-oz/
 
 ###pascal
 
-    declare Pascal AddList ShiftLeft ShiftRight
-    
-    fun {Pascal N}
-       if N==1 then [1]
-       else
+    declare Pascal AddList ShiftLeft ShiftRight  
+      
+    fun {Pascal N}  
+       if N==1 then [1]  
+       else  
           {AddList {ShiftLeft {Pascal N-1}}
           {ShiftRight {Pascal N-1}}}
        end
